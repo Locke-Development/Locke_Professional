@@ -13,6 +13,24 @@ except as permitted by applicable law or written agreement.
 ============================================================
 -->
 
-# Locke Professional | Libraries
+# Locke Professional | Choosing a starting point
 
-_Older edition. Private details have been removed from this revision._
+Start with the transaction type and the side you represent. Use the guided drafting tour to compare a narrow permission with a broad right to reuse data.
+
+[Take the guided drafting tour](https://lockeprofessional.com/guided-demo.html) · [Explore the workspace](https://lockeprofessional.com/)
+
+### Choose a side
+
+Review the sample clause for the customer, then consider how the vendor would read it. Note whose interests the proposed language serves.
+
+### Revisit a decision
+
+Find the original reason for limiting data use. Compare the new permission against that reason before sign-off.
+
+### Follow the obligation
+
+Find the accepted wording, owner and next review date. Check that the signed copy reflects the approved change.
+
+These examples illustrate product workflows. They do not provide legal advice.
+
+[Product overview](https://github.com/Locke-Development/Locke_Professional) · [Release guide](https://github.com/Locke-Development/Locke_Professional/blob/main/RELEASE.md) · [Locke Development](https://lockedevelopment.com/)

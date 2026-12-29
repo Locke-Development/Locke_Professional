@@ -13,6 +13,12 @@ except as permitted by applicable law or written agreement.
 ============================================================
 -->
 
-# Locke Professional | Product workflow
+# Locke Professional | Choose a side
 
-_Older edition. Private details have been removed from this revision._
+Review the sample clause for the customer, then consider how the vendor would read it. Note whose interests the proposed language serves.
+
+The agreed draft lets a supplier process delivery addresses to route shipments. The next draft adds permission to improve its services. When someone asks whether that includes model training, counsel needs the earlier decision, the new language and the person authorized to accept the change.
+
+[Take the guided drafting tour](https://lockeprofessional.com/guided-demo.html) · [Explore the workspace](https://lockeprofessional.com/)
+
+[Product overview](https://github.com/Locke-Development/Locke_Professional) · [Release guide](https://github.com/Locke-Development/Locke_Professional/blob/main/RELEASE.md) · [Locke Development](https://lockedevelopment.com/)
